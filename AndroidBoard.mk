@@ -1,3 +1,2 @@
 LOCAL_PATH := $(call my-dir)
-
-$(call add-radio-file,prebuilts/vbmeta.img)
+include $(DEVICE_PATH)/prebuilts/generate_vbmeta/vbmeta_flags1.mk
