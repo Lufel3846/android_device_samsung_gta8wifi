@@ -107,6 +107,8 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    compile_multilib: "both",
+    prefer: true,
 }
 
 filegroup {

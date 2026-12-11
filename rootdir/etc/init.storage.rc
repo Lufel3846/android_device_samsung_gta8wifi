@@ -30,11 +30,11 @@ on post-fs
     mkdir /mnt/vendor/productinfo 0771 system system
 #HS03 code for SR_SL6215_01_217 by zhaoxiangxiang at 2021/07/28 start
     chown system system /mnt/persist
-    chmod 0777 /mnt/persist
+    chmod 0771 /mnt/persist
     restorecon_recursive /mnt/persist
 
     chown system system /mnt/vendor_efs
-    chmod 0777 /mnt/vendor_efs
+    chmod 0771 /mnt/vendor_efs
     restorecon_recursive /mnt/vendor_efs
 
     chown radio system /mnt/vendor/efs
@@ -42,6 +42,6 @@ on post-fs
     restorecon_recursive /mnt/vendor/efs
 
     chown system system /efs
-    chmod 0777 /efs
+    chmod 0771 /efs
     restorecon_recursive /efs
 #HS03 code for SR_SL6215_01_217 by zhaoxiangxiang at 2021/07/28 end
